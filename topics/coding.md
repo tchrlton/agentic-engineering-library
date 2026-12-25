@@ -1,0 +1,64 @@
+# Agentic coding
+
+[Back to the index](../README.md)
+
+Working with coding agents on specifications, implementation, and review.
+
+- [Agentic Engineering Patterns — Simon Willison](https://simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/) · *Guide* · A practical introduction to writing and verifying software with coding agents.
+- [Agentic Engineering Toolkit](https://github.com/tchrlton/agentic-engineering-toolkit) · *Project* · Reusable skills, evaluation workflows, and a field guide for agent-assisted software work.
+- [My AI Adoption Journey — Mitchell Hashimoto](https://mitchellh.com/writing/my-ai-adoption-journey) · *Article* · A firsthand account of adopting agent-assisted workflows and building verification habits.
+- [Addy Osmani — agentic engineering topic guide](https://addyosmani.com/topics/agentic-engineering/) · *Article*
+- [Agent pull requests are everywhere heres how to review them](https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/) · *Article*
+- [Agentic autonomy levels](https://addyosmani.com/blog/agentic-autonomy-levels/) · *Article*
+- [Agentic code quality](https://addyosmani.com/blog/agentic-code-quality/) · *Article*
+- [Agentic code review](https://addyosmani.com/blog/agentic-code-review/) · *Article*
+- [Agentic engine optimization](https://addyosmani.com/blog/agentic-engine-optimization/) · *Article*
+- [Agentic engineering](https://addyosmani.com/blog/agentic-engineering/) · *Article*
+- [Agentic engineering toolkit](https://tchrlton.github.io/agentic-engineering-toolkit/) · *Guide*
+- [Agentic skill decay](https://addyosmani.com/blog/agentic-skill-decay/) · *Article*
+- [AI assisted engineering](https://addyosmani.com/blog/ai-assisted-engineering/) · *Article*
+- [AI code migration](https://claude.com/blog/ai-code-migration) · *Article*
+- [AI coding workflow](https://addyosmani.com/blog/ai-coding-workflow/) · *Article*
+- [AI driven prototyping v0 bolt and](https://addyo.substack.com/p/ai-driven-prototyping-v0-bolt-and) · *Article*
+- [An LLM codegen heros journey](https://harper.blog/2025/04/17/an-llm-codegen-heros-journey/) · *Article*
+- [Audit your agent files](https://addyosmani.com/blog/audit-your-agent-files/) · *Article*
+- [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) · *Docs*
+- [Brownfield agentic engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/) · *Article*
+- [Building with claude sonnet 5 5](https://claude.dev/blog/building-with-claude-sonnet-5-5/) · *Article*
+- [Career advice age of agents](https://addyosmani.com/blog/career-advice-age-of-agents/) · *Article*
+- [Claude code agent teams](https://addyosmani.com/blog/claude-code-agent-teams/) · *Article*
+- [Claude code expertise](https://www.anthropic.com/research/claude-code-expertise) · *Article*
+- [Claude Code hooks and events](https://code.claude.com/docs/en/hooks) · *Docs*
+- [Claude code in the cloud](https://claude.dev/blog/claude-code-in-the-cloud/) · *Article*
+- [Claude Code is My Computer](https://steipete.me/posts/2025/claude-code-is-my-computer) · *Article*
+- [Claude md best practices learned from optimizing claude code with prompt learning](https://arize.com/blog/claude-md-best-practices-learned-from-optimizing-claude-code-with-prompt-learning/) · *Article*
+- [Code agent orchestra](https://addyosmani.com/blog/code-agent-orchestra/) · *Article*
+- [Code review customize](https://code.claude.com/docs/en/code-review-customize) · *Docs*
+- [Codex best practices](https://developers.openai.com/codex/learn/best-practices) · *Docs*
+- [Codex CLI](https://developers.openai.com/codex/cli) · *Docs*
+- [Codex configuration reference](https://developers.openai.com/codex/config-reference/) · *Docs*
+- [Coding agents manager](https://addyosmani.com/blog/coding-agents-manager/) · *Article*
+- [Coding for the future agentic world](https://addyo.substack.com/p/coding-for-the-future-agentic-world) · *Article*
+- [Create custom subagents (Claude Code Docs)](https://code.claude.com/docs/en/sub-agents) · *Docs*
+- [Devtools MCP](https://addyosmani.com/blog/devtools-mcp/) · *Article*
+- [Extend Claude Code (Features Overview)](https://code.claude.com/docs/en/features-overview) · *Docs*
+- [Future agentic coding](https://addyosmani.com/blog/future-agentic-coding/) · *Article*
+- [Getting started with claude code mods](https://claude.dev/blog/getting-started-with-claude-code-mods/) · *Article*
+- [How good is AI at coding react really](https://addyosmani.com/blog/how-good-is-ai-at-coding-react-really/) · *Article*
+- [Manage Your Agent’s Loadout with Dr. Skill — Drew Breunig](https://www.dbreunig.com/2026/07/24/manage-your-agent-s-loadout-with-dr-skill.html) · *Article*
+- [OpenAI's Astra model page](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · *Docs*
+- [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) · *Article*
+- [Self improving agents](https://addyosmani.com/blog/self-improving-agents/) · *Article*
+- [Spec driven development with AI get started with a new open source toolkit](https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/) · *Article*
+- [The 80 problem in agentic coding](https://addyosmani.com/blog/the-80-problem-in-agentic-coding/) · *Article*
+- [The agent stack bet](https://addyosmani.com/blog/the-agent-stack-bet/) · *Article*
+- [The AI native software engineer](https://addyo.substack.com/p/the-ai-native-software-engineer) · *Article*
+- [The complete guide to pstack pt 1](https://poteto.fyi/en/articles/the-complete-guide-to-pstack-pt-1/) · *Article*
+- [The reality of AI assisted software](https://addyo.substack.com/p/the-reality-of-ai-assisted-software) · *Article*
+- [Treat AI generated code as a draft](https://addyosmani.com/blog/treat-ai-generated-code-as-a-draft/) · *Article*
+- [tried and not adopted](https://github.com/tchrlton/agentic-engineering-toolkit/blob/main/research/not-adopted.md) · *Project*
+- [Using claude code the unreasonable effectiveness of html](https://claude.dev/blog/using-claude-code-the-unreasonable-effectiveness-of-html/) · *Article*
+- [Using GPT-5 (Prompting & Reasoning Effort Guide)](https://developers.openai.com/api/docs/guides/latest-model/gpt-5.md) · *Docs*
+- [What Actually Is Claude Code's Plan Mode?](https://lucumr.pocoo.org/2025/12/17/what-is-plan-mode/) · *Article*
+- [Why i use cline for AI engineering](https://addyo.substack.com/p/why-i-use-cline-for-ai-engineering) · *Article*
+- [Write a testable specification](https://github.com/github/spec-kit) · *Tool*
