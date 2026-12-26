@@ -16,7 +16,18 @@ concurrency:
 jobs:
   links:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    env:
+      LYCHEE_ARGS: >-
+        --no-progress
+        --max-retries 3
+        --retry-wait-time 10
+        --timeout 30
+        --host-concurrency 2
+        --host-request-interval 500ms
+        --accept 200..=299,403,429,999
+        --exclude '^https://example\.org'
+        './**/*.md'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -25,27 +36,34 @@ jobs:
       # 403, 429, and 999 mean a site refused the automated request,
       # which does not show that the page is gone.
       - name: Check links
-        id: lychee
+        id: first
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: >-
-            --no-progress
-            --max-retries 3
-            --retry-wait-time 10
-            --timeout 30
-            --accept 200..=299,403,429,999
-            --exclude '^https://example\.org'
-            './**/*.md'
+          args: ${{ env.LYCHEE_ARGS }}
+          output: link-report.md
+          fail: false
+
+      # Only report links that fail twice, so a brief outage does not open an issue.
+      - name: Wait before rechecking
+        if: steps.first.outputs.exit_code == '2'
+        run: sleep 300
+
+      - name: Recheck links
+        id: second
+        if: steps.first.outputs.exit_code == '2'
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: ${{ env.LYCHEE_ARGS }}
           output: link-report.md
           fail: false
 
       # Exit code 2 means broken links. Any other nonzero code is a checker error.
       - name: Fail if the checker itself failed
-        if: steps.lychee.outputs.exit_code != '0' && steps.lychee.outputs.exit_code != '2'
+        if: ${{ !contains(fromJSON('["0", "2"]'), steps.second.outputs.exit_code || steps.first.outputs.exit_code) }}
         run: exit 1
 
       - name: Open or update the issue
-        if: steps.lychee.outputs.exit_code == '2'
+        if: steps.second.outputs.exit_code == '2'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
