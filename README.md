@@ -1,4 +1,4 @@
-# AI & Agentic Engineering
+# Agentic Engineering Library
 
 A curated collection of resources for understanding language models, building agents, and shipping software with them. The material ranges from books and courses to implementation guides, research, talks, and open-source tools.
 
