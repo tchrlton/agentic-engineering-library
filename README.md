@@ -29,3 +29,7 @@ A curated collection of resources for understanding language models, building ag
 ## Contributing
 
 See [the contribution guide](CONTRIBUTING.md) for how to add a resource or report a broken link. The layout is inspired by [Professional Programming](https://github.com/charlax/professional-programming).
+
+## License
+
+This list and its descriptions are licensed under [CC BY 4.0](LICENSE). You can share and adapt them with credit to [tchrlton](https://github.com/tchrlton). The linked resources belong to their authors and keep their own licenses.
