@@ -9,7 +9,7 @@ Instructions, context windows, memory, and how to keep useful information availa
 ## Context windows
 
 - [Context Inertia: When Agents Won’t Let Go — Drew Breunig](https://www.dbreunig.com/2026/10/14/context-inertia.html) · *Article* · Why an agent keeps chasing a goal after the evidence says to stop.
-- [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) · *Guide* · Manage instructions, tool results, memory, and other material that competes for context.
+- [Effective context engineering for AI agents — Anthropic](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) · *Guide* · Manage instructions, tool results, memory, and other material that competes for context.
 - [How Long Contexts Fail — Drew Breunig](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html) · *Article* · Why a million-token context window is not a reason to fill it.
 - [How to Fix Your Context — Drew Breunig](https://www.dbreunig.com/2025/06/26/how-to-fix-your-context.html) · *Article* · Six tactics for managing tools and information in the context window.
 - [The new rules of context engineering for Claude 5 generation models — Anthropic](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/) · *Article* · Lessons from removing over 80% of Claude Code’s system prompt for newer models.

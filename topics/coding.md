@@ -9,7 +9,7 @@ Working with coding agents on specifications, implementation, and review.
 ## Getting started
 
 - [Agentic Engineering — Addy Osmani](https://addyosmani.com/blog/agentic-engineering/) · *Article* · Defines the practice around human oversight and engineering rigor.
-- [Agentic Engineering Guide — Addy Osmani](https://addyosmani.com/topics/agentic-engineering/) · *Article* · A curated path through the author’s writing on agents, harnesses, evals, and software quality.
+- [Agentic Engineering Guide — Addy Osmani](https://addyosmani.com/topics/agentic-engineering/) · *Guide* · A curated path through the author’s writing on agents, harnesses, evals, and software quality.
 - [Agentic Engineering Patterns — Simon Willison](https://simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/) · *Guide* · A practical introduction to writing and verifying software with coding agents.
 - [An LLM Codegen Hero’s Journey — Harper Reed](https://harper.blog/2025/04/17/an-llm-codegen-heros-journey/) · *Article* · The stages from code completion to fully autonomous coding agents.
 - [My AI Adoption Journey — Mitchell Hashimoto](https://mitchellh.com/writing/my-ai-adoption-journey) · *Article* · A firsthand account of adopting agent-assisted workflows and building verification habits.
@@ -46,7 +46,7 @@ Working with coding agents on specifications, implementation, and review.
 - [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) · *Docs* · Supply missing context, give the agent a check to run, and enforce the rules that matter.
 - [Claude Code hooks reference](https://code.claude.com/docs/en/hooks) · *Docs* · Hook events, configuration schema, JSON formats, and exit codes.
 - [Claude Code in the cloud: a field guide to cloud sessions — Anthropic](https://claude.dev/blog/claude-code-in-the-cloud/) · *Article* · Workflows that suit cloud sessions, illustrated with four real ones.
-- [Claude Code is My Computer — Peter Steinberger](https://steipete.me/posts/2025/claude-code-is-my-computer) · *Article* · A personal account of giving an agent full system access. Read it alongside the safety page.
+- [Claude Code is My Computer — Peter Steinberger](https://steipete.me/posts/2025/claude-code-is-my-computer) · *Article* · A personal account of giving an agent full system access. Read it alongside the [safety page](safety.md).
 - [Codex best practices](https://developers.openai.com/codex/learn/best-practices) · *Docs* · Core habits for prompting, planning, and validation in Codex.
 - [Codex CLI](https://developers.openai.com/codex/cli) · *Docs* · How to use Codex from the terminal and in scripts.
 - [Codex configuration reference](https://developers.openai.com/codex/config-reference/) · *Docs* · A searchable reference for config.toml and requirements.toml.

@@ -5,9 +5,9 @@ A curated collection of resources for understanding language models, building ag
 ## Start here
 
 - **New to LLMs**. Follow the [Hugging Face LLM Course](topics/learning.md#courses), then read [AI and LLM foundations](topics/foundations.md) for the papers behind transformers and retrieval.
-- **Building an agent**. Read [Building effective agents](topics/agents.md), then use [Tools, skills, and MCP](topics/tools.md) to design interfaces and [Evaluation and verification](topics/evals.md) to measure outcomes.
-- **Using agents to write code**. Start with Simon Willison’s [Agentic Engineering Patterns](topics/coding.md), then add repository instructions and a [verification harness](topics/harness.md).
-- **Running agents across sessions**. Start with the long-running agent guides in [Harnesses and orchestration](topics/harness.md), then review [Safety and human oversight](topics/safety.md) before expanding tool access.
+- **Building an agent**. Read [Building effective agents](topics/agents.md#guides-and-concepts), then use [Tools, skills, and MCP](topics/tools.md) to design interfaces and [Evaluation and verification](topics/evals.md) to measure outcomes.
+- **Using agents to write code**. Start with Simon Willison’s [Agentic Engineering Patterns](topics/coding.md#getting-started), then add [repository instructions](topics/context.md#instruction-files) and [ways to verify the work](topics/evals.md#verifying-agent-work).
+- **Running agents across sessions**. Start with the long-running agent guides in [Harnesses and orchestration](topics/harness.md#long-running-agents-and-loops), then review [Safety and human oversight](topics/safety.md) before expanding tool access.
 
 ## Topics
 
@@ -25,6 +25,8 @@ A curated collection of resources for understanding language models, building ag
 | [Safety and human oversight](topics/safety.md) | Defensive guidance for permissions, sandboxing, reviewing changes, and supervising actions. |
 | [Agentic game development](topics/gamedev.md) | Agent skills and tooling for game engines, playtesting, and asset workflows. |
 | [Blogs, talks, and collections](topics/community.md) | Practitioner accounts, conference talks, public posts, and further reading. |
+
+Each entry has a type, such as *Article*, *Docs*, or *Tool*, and a short note on what it offers. Entries marked *Project* are the maintainer’s own work.
 
 ## Contributing
 

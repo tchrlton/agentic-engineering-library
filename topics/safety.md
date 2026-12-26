@@ -4,7 +4,7 @@
 
 Defensive guidance for permissions, sandboxing, reviewing changes, and supervising actions.
 
-- [AI-Generated Code: A Double-Edged Sword for Developers — Veracode](https://www.veracode.com/blog/ai-generated-code-security-risks/) · *Article* · Reports security flaws in 45% of AI-generated code. Written by a security vendor.
+- [AI-Generated Code: A Double-Edged Sword for Developers — Veracode](https://www.veracode.com/blog/ai-generated-code-security-risks/) · *Article* · A security vendor’s research, which found flaws in 45% of the AI-generated code it reviewed.
 - [Claude Code permission rules](https://code.claude.com/docs/en/permissions) · *Docs* · Fine-grained rules, modes, and managed policies for what Claude Code can do.
 - [Claude Code sandboxing](https://code.claude.com/docs/en/sandboxing) · *Docs* · What Bash sandboxing limits and how it works with permissions.
 - [Codex permissions](https://learn.chatgpt.com/docs/permissions) · *Docs* · Beta permission profiles for filesystem and network access.

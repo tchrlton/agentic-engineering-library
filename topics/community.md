@@ -10,7 +10,7 @@ Practitioner accounts, conference talks, public posts, and further reading.
 
 - [Advanced Context Engineering for Agents — Dex Horthy](https://www.youtube.com/watch?v=VvkhYWFWaKI) · *Talk* · Why context matters more than prompts, and how spec-first work changes a team.
 - [All Code Is Slop (Except Mine) — Lauren Tan](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine) · *Talk* · The work on an agent’s environment behind shipping thousands of pull requests.
-- [All Code Is Slop (Except Mine), reading edition — Lauren Tan](https://ai.engineer/code/2026/talks/lauren-tan) · *Talk* · A four-minute written version on turning corrections into code constraints and checks.
+- [All Code Is Slop (Except Mine), reading edition — Lauren Tan](https://ai.engineer/code/2026/talks/lauren-tan) · *Article* · A four-minute written version on turning corrections into code constraints and checks.
 - [How 30+ AI Agents Ship PRs While You Sleep — Lauren Tan](https://www.youtube.com/watch?v=6hxp0SpGxz8) · *Talk* · A one-hour session on skills, verification, cloud agents, and parallel execution.
 - [How Thorsten Ball Uses Amp, October 2026](https://www.youtube.com/watch?v=Z7l1EHfCMU8) · *Talk* · A walkthrough of day-to-day work with agents, including automations that check back on results.
 - [No Vibes Allowed: Solving Hard Problems in Complex Codebases — Dex Horthy](https://www.youtube.com/watch?v=rmvDxxNubIg) · *Talk* · Getting useful work from coding agents in large, established codebases.

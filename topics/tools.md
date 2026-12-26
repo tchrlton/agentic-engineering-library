@@ -40,7 +40,7 @@ Reusable skills, tool interfaces, coding assistants, and the protocols connectin
 
 ## Token usage
 
-- [RTK](https://www.rtk-ai.app/) · *Docs* · Compresses tool output before an agent reads it. Apache 2.0 licensed.
+- [RTK](https://www.rtk-ai.app/) · *Tool* · Compresses tool output before an agent reads it. Apache 2.0 licensed.
 - [RTK benchmarks](https://www.rtk-ai.app/benchmarks/) · *Docs* · Published cost, token, and pass-rate results by language ecosystem.
 - [RTK documentation](https://www.rtk-ai.app/docs/) · *Docs* · How to cut the bash output your agent reads for common dev commands.
 - [RTK pipelines](https://www.rtk-ai.app/pipelines/) · *Docs* · Reviewed pipelines listed with their cost results and requirements.

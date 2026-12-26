@@ -9,7 +9,7 @@ Long-running sessions, delegation, handoffs, durable state, and feedback loops.
 ## Harness design
 
 - [Agent Harness Engineering — Addy Osmani](https://addyosmani.com/blog/agent-harness-engineering/) · *Article* · Treats every agent mistake as a reason to improve the scaffolding around the model.
-- [Harness engineering — leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/) · *Case study* · A case study in giving agents repository conventions and feedback they can use.
+- [Harness engineering: leveraging Codex in an agent-first world — OpenAI](https://openai.com/index/harness-engineering/) · *Case study* · How one team gave agents repository conventions and feedback they could use.
 - [Skill Issue: Harness Engineering for Coding Agents — HumanLayer](https://www.humanlayer.dev/blog/skill-issue-harness-engineering-for-coding-agents) · *Article* · How to use an agent’s configuration points to improve its output.
 - [The Claude Code SDK and the Birth of HaaS — vtrivedy](https://www.vtrivedy.com/posts/claude-code-sdk-haas-harness-as-a-service) · *Article* · On the shift from LLM APIs to harness APIs.
 - [Unhobbling agent harnesses — Anthropic](https://claude.dev/blog/unhobbling-agent-harnesses/) · *Article* · When to remove structure that a more capable model no longer needs.
@@ -19,7 +19,7 @@ Long-running sessions, delegation, handoffs, durable state, and feedback loops.
 ## Long-running agents and loops
 
 - [Building effective agent automations — Anthropic](https://claude.dev/blog/building-effective-agent-automations/) · *Article* · A walkthrough of a reference implementation with common failure modes.
-- [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) · *Guide* · Structure initialization, progress records, and handoffs across sessions.
+- [Effective harnesses for long-running agents — Anthropic](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) · *Guide* · Structure initialization, progress records, and handoffs across sessions.
 - [Long-running Agents — Addy Osmani](https://addyosmani.com/blog/long-running-agents/) · *Article* · Why single-session agents hit limits, with five patterns for production.
 - [Ralph Wiggum as a “software engineer” — Geoffrey Huntley](https://ghuntley.com/ralph/) · *Article* · The post behind the technique of running a coding agent in a while loop.
 - [Scaling long-running autonomous coding — Cursor](https://cursor.com/blog/scaling-agents) · *Article* · Findings from running coding agents autonomously for weeks at a time.
