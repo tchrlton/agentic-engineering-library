@@ -57,7 +57,8 @@ jobs:
             echo
             head -c 60000 link-report.md
           } > issue.md
-          number=$(gh issue list --state open --app github-actions --json number,title \
+          number=$(gh api --method GET "repos/$GH_REPO/issues" \
+            -f state=open -f creator='github-actions[bot]' \
             --jq "map(select(.title == \"$title\"))[0].number // empty")
           if [ -n "$number" ]; then
             gh issue edit "$number" --body-file issue.md
