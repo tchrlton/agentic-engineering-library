@@ -46,7 +46,7 @@ jobs:
       # Only report links that fail twice, so a brief outage does not open an issue.
       - name: Wait before rechecking
         if: steps.first.outputs.exit_code == '2'
-        run: sleep 300
+        run: rm -f link-report.md && sleep 300
 
       - name: Recheck links
         id: second
