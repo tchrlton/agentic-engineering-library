@@ -2,8 +2,8 @@ name: Link check
 
 on:
   schedule:
-    # 14:17 UTC on the 1st of each month
-    - cron: "17 14 1 * *"
+    # 14:17 UTC every Monday
+    - cron: "17 14 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -71,7 +71,7 @@ jobs:
         run: |
           title="Broken links found"
           {
-            echo "The [monthly link check]($RUN_URL) found links that need a look."
+            echo "The [weekly link check]($RUN_URL) found links that need a look."
             echo
             head -c 60000 link-report.md
           } > issue.md
