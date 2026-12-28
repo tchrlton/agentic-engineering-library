@@ -28,6 +28,7 @@ jobs:
         --host-request-interval 500ms
         --accept 200..=299,403,429,999
         --exclude '^https://example\.org'
+        --exclude '^https://www\.amazon\.com/'
         './**/*.md'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -36,6 +37,7 @@ jobs:
 
       # 403, 429, and 999 mean a site refused the automated request,
       # which does not show that the page is gone.
+      # Amazon is excluded because it can return 404 to automated requests for live pages.
       - name: Check links
         id: first
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0

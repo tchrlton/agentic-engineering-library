@@ -8,9 +8,9 @@ Structured learning paths for application engineers and model builders.
 
 ## Books
 
-- [AI Engineering — Chip Huyen](https://www.oreilly.com/library/view/ai-engineering/9781098166298/) · *Book* · A systems-level guide to building, evaluating, and operating applications with foundation models.
+- [AI Engineering — Chip Huyen](https://www.amazon.com/dp/1098166302) · *Book* · A systems-level guide to building, evaluating, and operating applications with foundation models.
 - [Build a Large Language Model (From Scratch) — Sebastian Raschka](https://www.manning.com/books/build-a-large-language-model-from-scratch) · *Book* · Implement a GPT-style model in PyTorch and work through training and fine-tuning.
-- [Hands-On Large Language Models — Jay Alammar and Maarten Grootendorst](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/titlepage01.html) · *Book* · An illustrated guide to embeddings, language models, and practical NLP tasks.
+- [Hands-On Large Language Models — Jay Alammar and Maarten Grootendorst](https://www.amazon.com/dp/1098150961) · *Book* · An illustrated guide to embeddings, language models, and practical NLP tasks.
 - [Speech and Language Processing — Dan Jurafsky and James H. Martin](https://web.stanford.edu/~jurafsky/slp3/) · *Book* · A language processing textbook, with the third edition draft free online.
 - [Understanding Deep Learning — Simon J.D. Prince](https://udlbook.github.io/udlbook/) · *Book* · A deep learning textbook with a free PDF and accompanying notebooks.
 
