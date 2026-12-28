@@ -2,8 +2,9 @@ name: Link check
 
 on:
   schedule:
-    # 14:17 UTC every Monday
-    - cron: "17 14 * * 1"
+    # 8:00 AM Mountain Time every Monday
+    - cron: "0 8 * * 1"
+      timezone: "America/Denver"
   workflow_dispatch:
 
 permissions:
