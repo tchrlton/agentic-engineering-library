@@ -28,6 +28,10 @@ A curated collection of resources for understanding language models, building ag
 
 Each entry has a type, such as *Article*, *Docs*, or *Tool*, and a short note on what it offers. Entries marked *Project* are the maintainer’s own work.
 
+## Affiliate disclosure
+
+Links marked (affiliate) are affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.
+
 ## Contributing
 
 See [the contribution guide](CONTRIBUTING.md) for how to add a resource or report a broken link. The layout is inspired by [Professional Programming](https://github.com/charlax/professional-programming).
