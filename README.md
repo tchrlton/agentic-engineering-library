@@ -8,6 +8,7 @@ A curated collection of resources for understanding language models, building ag
 - **Building an agent**. Read [Building effective agents](topics/agents.md#guides-and-concepts), then use [Tools, skills, and MCP](topics/tools.md) to design interfaces and [Evaluation and verification](topics/evals.md) to measure outcomes.
 - **Using agents to write code**. Start with Simon Willison’s [Agentic Engineering Patterns](topics/coding.md#getting-started), then add [repository instructions](topics/context.md#instruction-files) and [ways to verify the work](topics/evals.md#verifying-agent-work).
 - **Running agents across sessions**. Start with the long-running agent guides in [Harnesses and orchestration](topics/harness.md#long-running-agents-and-loops), then review [Safety and human oversight](topics/safety.md) before expanding tool access.
+- **Working on several changes at once**. Compare [tools and plugins](topics/harness.md#tools-and-plugins) for keeping changes in separate Git worktrees and reviewing each agent’s diff.
 
 ## Topics
 
