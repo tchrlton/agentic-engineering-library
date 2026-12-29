@@ -2,9 +2,9 @@
 
 Suggest a resource, improve an annotation, or report a broken link by opening an issue or pull request.
 
-- Choose the topic where a reader would first look for this resource. Search the catalog for the title and destination before adding it, and keep each section in alphabetical order.
+- Before adding a resource, search the catalog for its title and link destination. Put it where a reader would expect to find it and keep the section in alphabetical order.
 - Use the author’s page, the publisher, the official documentation, or the upstream repository when available.
-- State what the reader can learn or do with it. Mention a paywall, prerequisites, or version constraints when they affect its usefulness.
+- Name the concrete problem the resource helps with. For research, say what was studied when that affects how a reader can use the result. Mention a paywall, prerequisites, or version constraints when they affect its usefulness.
 - If replacing a link, check that the replacement leads to the same resource or update the title and description to match.
 - Use public links and original annotations. Ask the source owner before adding material from a private project.
 

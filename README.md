@@ -1,6 +1,6 @@
 # Agentic Engineering Library
 
-A curated collection of resources for understanding language models, building agents, and shipping software with them. The material ranges from books and courses to implementation guides, research, talks, and open-source tools.
+Find books, courses, implementation guides, research, talks, and open-source tools for learning how language models work, building agents, and shipping software with them.
 
 ## Start here
 
@@ -27,7 +27,7 @@ A curated collection of resources for understanding language models, building ag
 | [Agentic game development](topics/gamedev.md) | Agent skills and tooling for game engines, playtesting, and asset workflows. |
 | [Blogs, talks, and collections](topics/community.md) | Practitioner accounts, conference talks, public posts, and further reading. |
 
-Each entry has a type, such as *Article*, *Docs*, or *Tool*, and a short note on what it offers. Entries marked *Project* are the maintainer’s own work.
+Each entry names the resource type, such as *Article*, *Docs*, or *Tool*, and what you can learn or do with it. Follow the entry link to inspect the resource itself. *Project* marks the maintainer’s own work.
 
 ## Affiliate disclosure
 
