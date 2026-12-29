@@ -48,9 +48,11 @@ Long-running sessions, delegation, handoffs, durable state, and feedback loops.
 - [Beads](https://github.com/gastownhall/beads) · *Tool* · A memory upgrade for coding agents.
 - [Compound Engineering plugin — Every](https://github.com/EveryInc/compound-engineering-plugin) · *Tool* · The official plugin for Claude Code, Codex, Cursor, and more.
 - [firstmate](https://github.com/kunchenguid/firstmate) · *Tool* · Talk to one agent that works with a crew of others.
-- [pstack](https://cursor.com/marketplace/cursor/pstack) · *Tool* · Cursor marketplace page for a set of rigorous, parallel agent workflows.
+- [Orca](https://github.com/stablyai/orca) · *Tool* · Work on tasks in separate Git worktrees, annotate changed lines, and send those notes back to the agent.
+- [pstack](https://cursor.com/marketplace/cursor/pstack) · *Tool* · Give Cursor a goal and a way to check the result, then let `/poteto-mode` choose a workflow.
 - [pstack for Codex](https://github.com/ScriptedAlchemy/pstack-codex) · *Tool* · A Codex port of pstack with skills, playbooks, and an installer.
-- [pstack source](https://github.com/cursor/plugins/tree/main/pstack) · *Tool* · The plugin’s source in Cursor’s official plugin repository.
+- [pstack source](https://github.com/cursor/plugins/tree/main/pstack) · *Tool* · Compare the playbooks for investigating a question, fixing a bug, and getting a pull request ready to merge.
 - [Symphony — OpenAI](https://github.com/openai/symphony) · *Tool* · Turns project work into isolated, autonomous implementation runs.
-- [T3 Code](https://github.com/pingdotgg/t3code) · *Tool* · Control Claude Code, Codex, and other agents from any computer or phone.
+- [T3 Code](https://github.com/pingdotgg/t3code) · *Tool* · Give each agent thread its own Git worktree and follow the same threads on desktop, web, or mobile through one server.
 - [The Complete Guide to pstack, Part 1 — Lauren Tan](https://poteto.fyi/en/articles/the-complete-guide-to-pstack-pt-1/) · *Article* · Makes the case that a verification skill is the most important item in an agent toolbox.
+- [The pstack guide — Cursor](https://github.com/cursor/plugins/tree/main/pstack/docs/guide) · *Guide* · Follow a task from setup through verification, then learn what evidence to ask for when an agent works overnight.
