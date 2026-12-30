@@ -25,6 +25,7 @@ Working with coding agents on specifications, implementation, and review.
 - [How Anthropic runs large-scale code migrations with Claude Code](https://claude.com/blog/ai-code-migration) · *Article* · A six-step migration process with an open-source starter kit.
 - [My LLM coding workflow going into 2026 — Addy Osmani](https://addyosmani.com/blog/ai-coding-workflow/) · *Article* · Specs before code, small chunks, plenty of context, and frequent commits.
 - [Tried and not adopted — Agentic Engineering Toolkit](https://github.com/tchrlton/agentic-engineering-toolkit/blob/main/research/not-adopted.md) · *Project* · A record of ideas the toolkit considered and left out.
+- [VoidZero Performance Playbook](https://perf.voidzero.dev/) · *Guide* · Prompts for measuring and improving JavaScript builds, test runs and agent feedback loops while checking that behavior stays the same.
 - [Why I use Cline for AI Engineering — Addy Osmani](https://addyo.substack.com/p/why-i-use-cline-for-ai-engineering) · *Article* · An early 2025 assessment of one coding assistant.
 
 ## Specifications and planning

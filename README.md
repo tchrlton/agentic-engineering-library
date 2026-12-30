@@ -26,6 +26,7 @@ Find books, courses, implementation guides, research, talks, and open-source too
 | [Safety and human oversight](topics/safety.md) | Defensive guidance for permissions, sandboxing, reviewing changes, and supervising actions. |
 | [Agentic game development](topics/gamedev.md) | Agent skills and tooling for game engines, playtesting, and asset workflows. |
 | [Blogs, talks, and collections](topics/community.md) | Practitioner accounts, conference talks, public posts, and further reading. |
+| [Favorites](topics/favorites.md) | The maintainer’s personal picks, grouped by format. |
 
 Each entry names the resource type, such as *Article*, *Docs*, or *Tool*, and what you can learn or do with it. Follow the entry link to inspect the resource itself. *Project* marks the maintainer’s own work.
 

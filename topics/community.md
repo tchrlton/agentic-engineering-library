@@ -33,6 +33,7 @@ Practitioner accounts, conference talks, public posts, and further reading.
 - [Launching Claude Ship — Boris Cherny](https://x.com/bcherny/status/2124961485801836573) · *Post* · Announces a beta product for shipping pull requests.
 - [MCP servers shipping with skills — Boris Cherny](https://x.com/bcherny/status/2125292098165612585) · *Post* · Announces that MCP servers can include skills that teach Claude Code to use them.
 - [Parallel exploration and adversarial testing — Lauren Tan](https://x.com/poteto/status/2131783153215766591) · *Post* · Build several versions of a game in parallel, then send bots to break it.
+- [Post — Aaron Levie](https://x.com/levie/status/2137792466636152922) · *Post* · A post from the Box CEO.
 - [PR counts as a proxy metric — Lauren Tan](https://x.com/poteto/status/2133398629218210138) · *Post* · Treats pull request counts as a conversation starter for engineering leads, not a goal.
 - [Shift left — Lauren Tan](https://x.com/poteto/status/2134680206749352047) · *Post* · A short prompt to use whenever you find yourself correcting your agent.
 - [Why parallel Codex runs are easy to manage — Peter Steinberger](https://x.com/steipete/status/1980964454549668263) · *Post* · Runs of 10 to 30 minutes leave time to look after several agents.
