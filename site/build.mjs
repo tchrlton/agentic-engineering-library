@@ -129,7 +129,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = join(root, "site", "index.html"), html = render(collect());
   if (process.argv.includes("--check")) {
     let current = ""; try { current = readFileSync(out, "utf8"); } catch {}
-    if (current !== html) { console.error("site/index.html is out of date. Run: node site/build.mjs"); process.exitCode = 1; }
+    if (current.replaceAll("\r\n", "\n") !== html) { console.error("site/index.html is out of date. Run: node site/build.mjs"); process.exitCode = 1; }
     else console.log("site/index.html is current");
   } else { writeFileSync(out, html); const { entries, topics } = collect(); console.log(`Wrote site/index.html: ${entries.length} entries, ${topics.length} topics`); }
 }
