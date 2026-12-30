@@ -15,6 +15,7 @@ Reusable skills, tool interfaces, coding assistants, and the protocols connectin
 - [Extend Claude with skills](https://code.claude.com/docs/en/skills) · *Docs* · Create, manage, and share skills in Claude Code.
 - [How we use skills — Anthropic](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/) · *Article* · Lessons from building and scaling hundreds of internal skills.
 - [Manage Your Agent’s Loadout with Dr. Skill — Drew Breunig](https://www.dbreunig.com/2026/07/24/manage-your-agent-s-loadout-with-dr-skill.html) · *Article* · How to keep an agent’s context clean by keeping its skills and tools in check.
+- [SF Builder — SF Giant](https://sfgiant.app/) · *Tool* · A symbol-drawing skill for Claude Code and Codex that measures its drawing against 7,500+ SF Symbols, then has a second agent review it against the brief.
 - [Skills for Real Engineers — Matt Pocock](https://github.com/mattpocock/skills) · *Tool* · Everyday engineering skills meant to leave you in control of the process.
 - [Skills vs Dynamic MCP Loadouts — Armin Ronacher](https://lucumr.pocoo.org/2025/12/13/skills-vs-mcp/) · *Article* · Findings from moving MCP servers to skills.
 - [Superpowers](https://github.com/obra/superpowers) · *Tool* · A skills framework paired with a software development methodology.

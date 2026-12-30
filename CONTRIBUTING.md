@@ -14,6 +14,8 @@ Follow this entry format.
 - [Resource title — Author](https://example.org/resource) · *Guide* · One sentence on what the reader can learn.
 ```
 
+After editing a topic page, run `node site/build.mjs` with Node 22 or later to rebuild the search page, and update the resource count in the README. `node site/build.mjs --check` reports whether the page is current.
+
 By contributing, you agree that your text is licensed under [CC BY 4.0](LICENSE).
 
 For a link report, include the topic page, the old title and URL, and a replacement if you have one.
