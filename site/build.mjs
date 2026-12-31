@@ -85,7 +85,7 @@ const { entries, topics } = JSON.parse(document.getElementById("data").textConte
 const $ = id => document.getElementById(id);
 const types = [...new Set(entries.map(e => e.type))].sort();
 let type = "";
-$("sub").textContent = entries.length + " resources across " + topics.length + " topics";
+$("sub").textContent = entries.length + " entries across " + topics.length + " topics";
 if (/Mac|iPhone|iPad/.test(navigator.platform)) $("hint").textContent = "⌘ K";
 const chip = (label, value) => {
   const b = document.createElement("button"); b.className = "chip"; b.textContent = label; b.type = "button";

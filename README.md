@@ -2,6 +2,8 @@
 
 Find books, courses, implementation guides, research, talks, and open-source tools for learning how language models work, building agents, and shipping software with them.
 
+To search all 257 entries across 13 topics, download [the search page](site/index.html) and open it in your browser. Press `/` to focus the search box and `Esc` to clear it. Search works offline.
+
 ## Start here
 
 - **New to LLMs**. Follow the [Hugging Face LLM Course](topics/learning.md#courses), then read [AI and LLM foundations](topics/foundations.md) for the papers behind transformers and retrieval.
@@ -21,7 +23,7 @@ Find books, courses, implementation guides, research, talks, and open-source too
 | [Prompt and context engineering](topics/context.md) | Instructions, context windows, memory, and how to keep useful information available. |
 | [Harnesses and orchestration](topics/harness.md) | Long-running sessions, delegation, handoffs, durable state, and feedback loops. |
 | [Tools, skills, and MCP](topics/tools.md) | Reusable skills, tool interfaces, coding assistants, and the protocols connecting them. |
-| [Evaluation and verification](topics/evals.md) | Evaluation design, regression checks, test evidence, and research about agent performance. |
+| [Evaluation and verification](topics/evals.md) | Evaluation design, regression checks, test evidence, property testing, and research about agent performance. |
 | [Models, cost, and deployment](topics/production.md) | Model selection, serving, caching, and telemetry. |
 | [Safety and human oversight](topics/safety.md) | Defensive guidance for permissions, sandboxing, reviewing changes, and supervising actions. |
 | [Agentic game development](topics/gamedev.md) | Agent skills and tooling for game engines, playtesting, and asset workflows. |

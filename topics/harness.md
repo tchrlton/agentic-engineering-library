@@ -9,6 +9,7 @@ Long-running sessions, delegation, handoffs, durable state, and feedback loops.
 ## Harness design
 
 - [Agent Harness Engineering — Addy Osmani](https://addyosmani.com/blog/agent-harness-engineering/) · *Article* · Treats every agent mistake as a reason to improve the scaffolding around the model.
+- [Agent project setup — Lauren Tan](https://x.com/poteto/status/2137749795133354178) · *Case study* · Diagrams show how one team separates design judgment from automated checks and compares skill edits. The reported revert count measures rollbacks, not all defects.
 - [Harness engineering: leveraging Codex in an agent-first world — OpenAI](https://openai.com/index/harness-engineering/) · *Case study* · How one team gave agents repository conventions and feedback they could use.
 - [Skill Issue: Harness Engineering for Coding Agents — HumanLayer](https://www.humanlayer.dev/blog/skill-issue-harness-engineering-for-coding-agents) · *Article* · How to use an agent’s configuration points to improve its output.
 - [The Claude Code SDK and the Birth of HaaS — vtrivedy](https://www.vtrivedy.com/posts/claude-code-sdk-haas-harness-as-a-service) · *Article* · On the shift from LLM APIs to harness APIs.
