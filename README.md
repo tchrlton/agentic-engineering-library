@@ -2,7 +2,7 @@
 
 Find books, courses, implementation guides, research, talks, and open-source tools for learning how language models work, building agents, and shipping software with them.
 
-To search all 257 entries across 13 topics, download [the search page](site/index.html) and open it in your browser. Press `/` to focus the search box and `Esc` to clear it. Search works offline.
+To search all 258 entries across 13 topics, download [the search page](site/index.html) and open it in your browser. Press `/` to focus the search box and `Esc` to clear it. Search works offline.
 
 ## Start here
 
