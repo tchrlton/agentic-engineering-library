@@ -12,6 +12,7 @@ Reusable skills, tool interfaces, coding assistants, and the protocols connectin
 - [Agent Skills — Addy Osmani](https://addyosmani.com/blog/agent-skills/) · *Article* · A skill set that stops agents skipping specs, tests, and reviews.
 - [Anthropic Skills](https://github.com/anthropics/skills) · *Tool* · Anthropic’s public repository for Agent Skills.
 - [Build skills for Codex](https://learn.chatgpt.com/docs/build-skills) · *Docs* · Package instructions, resources, and scripts for ChatGPT and Codex.
+- [Emil Kowalski’s UI skills](https://github.com/emilkowalski/skills) · *Tool* · Skills for building, reviewing, and stress-testing web interfaces, with a focus on motion, gestures, layout shift, and mobile details.
 - [Extend Claude with skills](https://code.claude.com/docs/en/skills) · *Docs* · Create, manage, and share skills in Claude Code.
 - [How we use skills — Anthropic](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/) · *Article* · Lessons from building and scaling hundreds of internal skills.
 - [Manage Your Agent’s Loadout with Dr. Skill — Drew Breunig](https://www.dbreunig.com/2026/07/24/manage-your-agent-s-loadout-with-dr-skill.html) · *Article* · How to keep an agent’s context clean by keeping its skills and tools in check.
