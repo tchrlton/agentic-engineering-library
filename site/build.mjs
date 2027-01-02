@@ -8,21 +8,25 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ENTRY = /^- \[(.+?)\]\((\S+?)\)( \(affiliate\))? · \*(.+?)\* · (.+)$/;
 
 export function collect() {
-  const entries = [], topics = [];
+  const entries = [], topics = [], problems = [];
   for (const file of readdirSync(join(root, "topics")).filter(f => f.endsWith(".md")).sort()) {
     const lines = readFileSync(join(root, "topics", file), "utf8").replaceAll("\r\n", "\n").split("\n");
     const topic = (lines.find(l => l.startsWith("# ")) ?? file).replace(/^# /, "");
     topics.push({ topic, file });
     let section = "";
-    for (const line of lines) {
+    for (const [i, line] of lines.entries()) {
       if (line.startsWith("## ")) section = line.slice(3);
       const m = ENTRY.exec(line);
-      if (!m) continue;
+      if (!m) {
+        if (/^\s*[-*] \[.*\]\(https?:/.test(line)) problems.push("topics/" + file + ":" + (i + 1) + " " + line.slice(0, 120));
+        continue;
+      }
       const [, label, url, affiliate, type, about] = m;
-      const [title, author = ""] = label.split(" — ");
+      const dash = label.lastIndexOf(" — "), title = dash < 0 ? label : label.slice(0, dash), author = dash < 0 ? "" : label.slice(dash + 3);
       entries.push({ title: title + (affiliate ? " (affiliate)" : ""), author, url, type, about: about.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"), topic, file, section });
     }
   }
+  if (problems.length) throw new Error("These lines do not follow the entry format in CONTRIBUTING.md:\n" + problems.join("\n"));
   return { entries, topics };
 }
 
@@ -56,12 +60,13 @@ export function render({ entries, topics }) {
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   .count { color:var(--dim); font-size:14px; margin:14px 0 6px; }
   ol { list-style:none; margin:0; padding:0; }
-  li { padding:12px 0; border-bottom:1px solid var(--line); }
+  li { overflow-wrap:anywhere; padding:12px 0; border-bottom:1px solid var(--line); }
   li a { color:var(--text); font-weight:600; text-decoration:none; }
   li a:hover, li a:focus { color:var(--accent); text-decoration:underline; }
   .meta { color:var(--dim); font-size:13px; }
   .type { color:var(--accent); }
   .about { margin:2px 0 0; }
+  code { font:0.9em ui-monospace, monospace; }
   footer { margin-top:28px; color:var(--dim); font-size:14px; }
   footer a { color:inherit; }
 </style>
@@ -89,7 +94,8 @@ export function render({ entries, topics }) {
 "use strict";
 const { entries, topics } = JSON.parse(document.getElementById("data").textContent);
 const $ = id => document.getElementById(id);
-$("sub").textContent = entries.length + " entries across " + topics.length + " topics";
+const count = (n, one, many) => n + " " + (n === 1 ? one : many);
+$("sub").textContent = count(entries.length, "entry", "entries") + " across " + count(topics.length, "topic", "topics");
 if (/Mac|iPhone|iPad/.test(navigator.platform)) $("hint").textContent = "⌘ K";
 const fold = s => s.toLowerCase().normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "");
 // Words match from their start. The second copy splits names such as PostgreSQL, so "sql" still finds them.
@@ -127,7 +133,7 @@ function draw() {
   $("count").textContent = hits.length ? (hits.length === entries.length ? "Showing all " + hits.length : hits.length + " of " + entries.length)
     : "No entries" + (words.length ? ' match "' + $("q").value.trim() + '"' : "") + (chosen ? " in " + chosen : "") + ".";
   // Keep the search when dropping the filters would find something.
-  $("reset").hidden = !!hits.length;
+  $("reset").hidden = !!hits.length || !(words.length || chosen);
   $("reset").dataset.keep = found.length ? "1" : "";
   $("reset").textContent = found.length ? "Show " + found.length + " in all topics and types" : chosen ? "Clear search and filters" : "Clear search";
   $("list").replaceChildren(...hits.map(e => {
@@ -136,7 +142,8 @@ function draw() {
     meta.className = "meta";
     const t = document.createElement("span"); t.className = "type"; t.textContent = e.type;
     meta.append(t, " · " + e.topic + (e.section ? " › " + e.section : ""));
-    about.className = "about"; about.textContent = e.about;
+    about.className = "about";
+    e.about.split(/\`([^\`]+)\`/).forEach((s, i) => { if (i % 2) { const c = document.createElement("code"); c.textContent = s; about.append(c); } else about.append(s); });
     li.append(a, meta, about); return li;
   }));
   const u = new URL(location), put = (k, v) => v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
@@ -168,10 +175,11 @@ draw();
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const out = join(root, "site", "index.html"), html = render(collect());
+  let library; try { library = collect(); } catch (e) { console.error(e.message); process.exit(1); }
+  const out = join(root, "site", "index.html"), html = render(library);
   if (process.argv.includes("--check")) {
     let current = ""; try { current = readFileSync(out, "utf8"); } catch {}
     if (current.replaceAll("\r\n", "\n") !== html) { console.error("site/index.html is out of date. Run: node site/build.mjs"); process.exitCode = 1; }
     else console.log("site/index.html is current");
-  } else { writeFileSync(out, html); const { entries, topics } = collect(); console.log(`Wrote site/index.html: ${entries.length} entries, ${topics.length} topics`); }
+  } else { writeFileSync(out, html); const { entries, topics } = library; console.log(`Wrote site/index.html: ${entries.length} entries, ${topics.length} topics`); }
 }

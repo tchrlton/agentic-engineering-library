@@ -26,12 +26,13 @@
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   .count { color:var(--dim); font-size:14px; margin:14px 0 6px; }
   ol { list-style:none; margin:0; padding:0; }
-  li { padding:12px 0; border-bottom:1px solid var(--line); }
+  li { overflow-wrap:anywhere; padding:12px 0; border-bottom:1px solid var(--line); }
   li a { color:var(--text); font-weight:600; text-decoration:none; }
   li a:hover, li a:focus { color:var(--accent); text-decoration:underline; }
   .meta { color:var(--dim); font-size:13px; }
   .type { color:var(--accent); }
   .about { margin:2px 0 0; }
+  code { font:0.9em ui-monospace, monospace; }
   footer { margin-top:28px; color:var(--dim); font-size:14px; }
   footer a { color:inherit; }
 </style>
@@ -59,7 +60,8 @@
 "use strict";
 const { entries, topics } = JSON.parse(document.getElementById("data").textContent);
 const $ = id => document.getElementById(id);
-$("sub").textContent = entries.length + " entries across " + topics.length + " topics";
+const count = (n, one, many) => n + " " + (n === 1 ? one : many);
+$("sub").textContent = count(entries.length, "entry", "entries") + " across " + count(topics.length, "topic", "topics");
 if (/Mac|iPhone|iPad/.test(navigator.platform)) $("hint").textContent = "⌘ K";
 const fold = s => s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
 // Words match from their start. The second copy splits names such as PostgreSQL, so "sql" still finds them.
@@ -97,7 +99,7 @@ function draw() {
   $("count").textContent = hits.length ? (hits.length === entries.length ? "Showing all " + hits.length : hits.length + " of " + entries.length)
     : "No entries" + (words.length ? ' match "' + $("q").value.trim() + '"' : "") + (chosen ? " in " + chosen : "") + ".";
   // Keep the search when dropping the filters would find something.
-  $("reset").hidden = !!hits.length;
+  $("reset").hidden = !!hits.length || !(words.length || chosen);
   $("reset").dataset.keep = found.length ? "1" : "";
   $("reset").textContent = found.length ? "Show " + found.length + " in all topics and types" : chosen ? "Clear search and filters" : "Clear search";
   $("list").replaceChildren(...hits.map(e => {
@@ -106,7 +108,8 @@ function draw() {
     meta.className = "meta";
     const t = document.createElement("span"); t.className = "type"; t.textContent = e.type;
     meta.append(t, " · " + e.topic + (e.section ? " › " + e.section : ""));
-    about.className = "about"; about.textContent = e.about;
+    about.className = "about";
+    e.about.split(/`([^`]+)`/).forEach((s, i) => { if (i % 2) { const c = document.createElement("code"); c.textContent = s; about.append(c); } else about.append(s); });
     li.append(a, meta, about); return li;
   }));
   const u = new URL(location), put = (k, v) => v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
