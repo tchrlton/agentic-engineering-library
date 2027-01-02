@@ -30,6 +30,8 @@ export function collect() {
   return { entries, topics };
 }
 
+const count = (n, one, many) => n + " " + (n === 1 ? one : many);
+
 export function render({ entries, topics }) {
   const data = JSON.stringify({ entries, topics }).replaceAll("<", "\\u003c");
   return `<!DOCTYPE html>
@@ -43,6 +45,7 @@ export function render({ entries, topics }) {
   :root { color-scheme:light dark; --bg:#fbfaf7; --panel:#fff; --text:#1d1c1a; --dim:#6b6862; --line:#e4e1da; --accent:#b5541c; }
   @media (prefers-color-scheme: dark) { :root { --bg:#151514; --panel:#1d1d1b; --text:#ecebe7; --dim:#a19e97; --line:#33322f; --accent:#f08a4b; } }
   * { box-sizing:border-box; }
+  html { scrollbar-gutter:stable; }
   body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; }
   .wrap { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
   h1 { font-size:28px; line-height:1.15; margin:0 0 4px; letter-spacing:-0.01em; }
@@ -58,8 +61,9 @@ export function render({ entries, topics }) {
   select.on { border-color:var(--accent); }
   #reset { cursor:pointer; }
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
-  .count { color:var(--dim); font-size:14px; margin:14px 0 6px; }
+  .count { font-variant-numeric:tabular-nums; color:var(--dim); font-size:14px; margin:14px 0 6px; }
   ol { list-style:none; margin:0; padding:0; }
+  ol.loading { min-height:100vh; } /* keeps the footer below the screen until the list is drawn */
   li { overflow-wrap:anywhere; padding:12px 0; border-bottom:1px solid var(--line); }
   li a { color:var(--text); font-weight:600; text-decoration:none; }
   li a:hover, li a:focus { color:var(--accent); text-decoration:underline; }
@@ -74,7 +78,7 @@ export function render({ entries, topics }) {
 <body>
 <div class="wrap">
   <h1>Agentic Engineering Library</h1>
-  <p class="sub" id="sub"></p>
+  <p class="sub">${count(entries.length, "entry", "entries")} across ${count(topics.length, "topic", "topics")}</p>
   <div class="bar">
     <label class="search"><span aria-hidden="true">⌕</span>
       <input id="q" type="search" placeholder="Search titles, authors and notes" aria-label="Search the library" autocomplete="off">
@@ -84,9 +88,9 @@ export function render({ entries, topics }) {
       <select id="type" aria-label="Type" autocomplete="off"></select>
     </div>
   </div>
-  <p class="count" id="count" aria-live="polite"></p>
+  <p class="count" id="count" aria-live="polite">Showing all ${entries.length}</p>
   <button id="reset" type="button" hidden></button>
-  <ol id="list"></ol>
+  <ol id="list" class="loading"></ol>
   <footer>Built from the <a href="https://github.com/tchrlton/agentic-engineering-library">topic pages</a>. Links marked (affiliate) are affiliate links.</footer>
 </div>
 <script id="data" type="application/json">${data}</script>
@@ -94,8 +98,6 @@ export function render({ entries, topics }) {
 "use strict";
 const { entries, topics } = JSON.parse(document.getElementById("data").textContent);
 const $ = id => document.getElementById(id);
-const count = (n, one, many) => n + " " + (n === 1 ? one : many);
-$("sub").textContent = count(entries.length, "entry", "entries") + " across " + count(topics.length, "topic", "topics");
 if (/Mac|iPhone|iPad/.test(navigator.platform)) $("hint").textContent = "⌘ K";
 const fold = s => s.toLowerCase().normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "");
 // Words match from their start. The second copy splits names such as PostgreSQL, so "sql" still finds them.
@@ -136,6 +138,7 @@ function draw() {
   $("reset").hidden = !!hits.length || !(words.length || chosen);
   $("reset").dataset.keep = found.length ? "1" : "";
   $("reset").textContent = found.length ? "Show " + found.length + " in all topics and types" : chosen ? "Clear search and filters" : "Clear search";
+  $("list").className = "";
   $("list").replaceChildren(...hits.map(e => {
     const li = document.createElement("li"), a = document.createElement("a"), meta = document.createElement("div"), about = document.createElement("p");
     a.href = e.url; a.textContent = e.title + (e.author ? " — " + e.author : "");
