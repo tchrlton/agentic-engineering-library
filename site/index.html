@@ -87,10 +87,14 @@ for (const f of filters) {
   f.el.value = f.options.some(o => o[0] === wanted) ? wanted : "";
   f.el.addEventListener("change", update);
 }
+// Entries with the searched words in the title come first, then author and section. Ties keep library order.
+const titles = entries.map(e => fold(e.title)), places = entries.map(e => fold([e.author, e.topic, e.section].join(" ")));
+const score = (i, tests) => tests.reduce((n, t) => n + (t.test(titles[i]) ? 2 : t.test(places[i]) ? 1 : 0), 0);
 const passes = (f, e) => !f.el.value || f.of(e) === f.el.value;
 function draw() {
   const words = fold($("q").value).split(/\s+/).filter(Boolean), tests = words.map(matcher);
-  const found = entries.filter((e, i) => tests.every(t => t.test(haystack[i])));
+  const found = [...entries.keys()].filter(i => tests.every(t => t.test(haystack[i])))
+    .map(i => ({ e: entries[i], n: score(i, tests) })).sort((a, b) => b.n - a.n).map(x => x.e);
   const hits = found.filter(e => filters.every(f => passes(f, e)));
   for (const f of filters) {
     // A count is what choosing that option would show, given the search and the other filter.
