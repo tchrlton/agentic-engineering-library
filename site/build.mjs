@@ -50,7 +50,7 @@ export function render({ entries, topics }) {
   html { scrollbar-gutter:stable; }
   body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; }
   .wrap { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
-  h1 { font-size:28px; line-height:1.15; margin:0 0 4px; letter-spacing:-0.01em; }
+  h1 { font-size:clamp(21px, 6.4vw, 28px); line-height:1.15; margin:0 0 4px; letter-spacing:-0.01em; }
   .sub { color:var(--dim); margin:0 0 20px; }
   .bar { position:sticky; top:0; background:var(--bg); padding:10px 0; z-index:1; }
   .search { display:flex; align-items:center; gap:8px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
@@ -59,10 +59,15 @@ export function render({ entries, topics }) {
   kbd { flex:none; font:12px ui-monospace, monospace; color:var(--dim); border:1px solid var(--line); border-radius:5px; padding:1px 6px; }
   .filters { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px; }
   select, #reset { height:44px; font:inherit; color:inherit; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:0 10px; }
-  select { width:100%; min-width:0; text-overflow:ellipsis; }
+  /* One mid-grey reads on both themes, so the icons need no dark copy. */
+  select { appearance:none; width:100%; min-width:0; padding-right:32px; text-overflow:ellipsis; background:var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23858179' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5'/%3E%3C/svg%3E") no-repeat right 12px center; }
+  select option { background:var(--panel); }
+  #q::-webkit-search-cancel-button { appearance:none; width:16px; height:16px; cursor:pointer; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23858179' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='m4 4 8 8M12 4l-8 8'/%3E%3C/svg%3E") center no-repeat; }
+  .search svg { flex:none; color:var(--dim); }
   select.on { border-color:var(--accent); }
-  #reset { cursor:pointer; touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent; }
-  #reset:active { border-color:var(--accent); }
+  #reset { transition:transform 160ms cubic-bezier(0.23, 1, 0.32, 1); cursor:pointer; touch-action:manipulation; user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent; }
+  #reset:active { border-color:var(--accent); transform:scale(0.97); }
+  @media (prefers-reduced-motion:reduce) { #reset { transition:none; } #reset:active { transform:none; } }
   @media (min-width:640px) and (max-height:500px) { .bar { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:8px; } .filters { margin:0; } }
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   #q { outline:none; } /* the box around it shows focus */
@@ -87,7 +92,7 @@ export function render({ entries, topics }) {
   <h1>Agentic Engineering Library</h1>
   <p class="sub">${count(entries.length, "entry", "entries")} across ${count(topics.length, "topic", "topics")}</p>
   <div class="bar">
-    <label class="search"><span aria-hidden="true">⌕</span>
+    <label class="search"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
       <input id="q" type="search" placeholder="Search titles, authors and notes" aria-label="Search the library" autocomplete="off" enterkeyhint="search">
       <kbd id="hint">Ctrl K</kbd></label>
     <div class="filters">
