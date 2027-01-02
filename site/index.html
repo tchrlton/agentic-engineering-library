@@ -76,7 +76,7 @@ const haystack = entries.map(e => { const t = [e.title, e.author, e.type, e.abou
 const matcher = w => new RegExp((/^[a-z0-9]/.test(w) ? "(^|[^a-z0-9])" : "") + w.replace(/[.*+?^{}$()|[\]\\]/g, "\\$&"));
 // Each filter: its dropdown, the entry field it reads, and [value, label] pairs. A topic's value is its file name.
 const filters = [
-  { el: $("topic"), all: "All topics", of: e => e.file.replace(/.md$/, ""), options: topics.map(t => [t.file.replace(/.md$/, ""), t.topic]) },
+  { el: $("topic"), all: "All topics", of: e => e.file.replace(/\.md$/, ""), options: topics.map(t => [t.file.replace(/\.md$/, ""), t.topic]) },
   { el: $("type"), all: "All types", of: e => e.type, options: [...new Set(entries.map(e => e.type))].map(t => [t, t]) },
 ];
 const params = new URLSearchParams(location.search);
@@ -89,7 +89,7 @@ for (const f of filters) {
 }
 const passes = (f, e) => !f.el.value || f.of(e) === f.el.value;
 function draw() {
-  const words = fold($("q").value).split(/s+/).filter(Boolean), tests = words.map(matcher);
+  const words = fold($("q").value).split(/\s+/).filter(Boolean), tests = words.map(matcher);
   const found = entries.filter((e, i) => tests.every(t => t.test(haystack[i])));
   const hits = found.filter(e => filters.every(f => passes(f, e)));
   for (const f of filters) {
